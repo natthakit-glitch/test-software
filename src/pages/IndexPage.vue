@@ -11,7 +11,7 @@
         class="q-mt-md"
         color="primary"
         to="/second"
-        label="เข้าสู่หน้าที่สอง"
+        label="เข้าสู่หน้าที่สอง  feature2"
         no-caps
       />
     </div>
