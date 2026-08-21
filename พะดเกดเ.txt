@@ -1,0 +1,10 @@
+git init
+git branch -M master
+git add .
+git commit -m "..."
+git remote add origin ...
+git push -u origin master
+git branch feature1
+git switch feature1
+git push -u origin feature1
+git merge --no-ff feature1 -m "..."
