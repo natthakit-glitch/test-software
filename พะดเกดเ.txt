@@ -8,3 +8,9 @@ git branch feature1
 git switch feature1
 git push -u origin feature1
 git merge --no-ff feature1 -m "..."
+
+docker build -t ชื่อ
+docker run -d -p 8000:8000 --name fastapi-app fastapi-๙ื่อ 
+
+docker tag fastapi-name natthakit/fastapi-name:1.0
+docker push natthakit/fastapi-name:1.0
